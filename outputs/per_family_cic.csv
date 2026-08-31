@@ -1,0 +1,4 @@
+family,is_benign,support,detected,missed,inconclusive,detected_rate,detected_rate_std
+PortScan,False,47679.0,45463.3,260.0,1955.7,0.9535,0.0002
+DDoS,False,38408.0,38282.0,125.0,1.0,0.9967,0.0018
+BENIGN,True,226552.0,33591.0,155089.0,37872.0,0.1483,0.0005

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Conjuntos de dados (públicos e grandes; descarregar à parte)
+datasets/
+
+# Dissertação em LaTeX (entregue separadamente)
+relatorio/
+
+# Resultados exploratórios e cache
+outputs/archive_old/
+.mplconfig/
+outputs/.mplconfig/
+
+# Editor
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

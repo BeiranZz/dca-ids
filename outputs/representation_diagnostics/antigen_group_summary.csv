@@ -1,0 +1,3 @@
+dataset,antigen_columns,rows,distinct_antigens,singleton_antigens,singleton_antigens_pct,rows_in_singletons,rows_in_singletons_pct,min_group_size,median_group_size,mean_group_size,max_group_size
+UNSW-NB15,proto|state|ct_state_ttl,175341,151,5,3.3112582781456954,5,0.0028515863374795397,1,100.0,1161.1986754966888,51407
+CIC-IDS2017,Destination Port,729491,36783,13447,36.557648913900444,13447,1.843340082331379,1,2.0,19.83228665416089,213790

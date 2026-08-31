@@ -1,0 +1,3 @@
+split,first_feature,second_feature,rows,equal_value_rows,different_value_rows,equal_value_pct,both_active_rows,first_only_active_rows,second_only_active_rows,neither_active_rows
+calibration,is_ftp_login,ct_ftp_cmd,175341,175341,0,100.0,2567,0,0,172774
+final_evaluation_audit,is_ftp_login,ct_ftp_cmd,82332,82324,8,99.99028324345333,678,0,2,81652
