@@ -13,6 +13,10 @@ datasets/
 # Dissertação em LaTeX (entregue separadamente)
 relatorio/
 
+# Defesa: publicar apenas os diapositivos em PDF
+defesa/*
+!defesa/diapositivos_defesa.pdf
+
 # Resultados exploratórios e cache
 outputs/archive_old/
 .mplconfig/

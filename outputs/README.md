@@ -37,12 +37,16 @@ As figuras finais usadas no texto estao em `relatorio/pic/`, nao neste diretorio
 - UNSW-NB15: `cm_unsw.png`, `pr_curve_unsw.png`, `mcav_unsw.png`, `threshold_sweep_unsw.png`.
 - CIC-IDS2017: `cm_cic_ids2017.png`, `pr_curve_cic.png`, `mcav_cic_by_class.png`, `threshold_sweep_cic.png`.
 
+Nota: a pasta `relatorio/` nao faz parte do repositorio publico. As figuras
+podem ser geradas de novo com os comandos de `experiments/COMANDOS_EXECUCAO.md`.
+
 ## Ficheiros historicos ou diagnosticos
 
 Experiencias anteriores, testes de diagnostico e resultados de formulacoes
 anteriores foram movidos para `outputs/archive_old/` para manter a pasta
-principal limpa sem perder rastreabilidade. Os valores finais do relatorio
-devem vir dos ficheiros listados nas seccoes anteriores.
+principal limpa sem perder rastreabilidade. Essa pasta tambem nao faz parte do
+repositorio publico. Os valores finais do relatorio devem vir dos ficheiros
+listados nas seccoes anteriores.
 
 Os ficheiros `baselines_vs_dca_unsw.md`,
 `baselines_vs_dca_unsw_summary.csv` e
